@@ -5,6 +5,7 @@ import "./globals.css";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import Script from 'next/script';
+import Footer from "@/components/Footer";
 
 // --- フォント設定 ---
 const notoSansJp = Noto_Sans_JP({
@@ -76,7 +77,8 @@ export default function RootLayout({
         </noscript>
         <ThemeProvider>
           <ThemeSwitcher />
-          {children}
+          <main>{children}</main> {/* childrenをmainタグで囲むとより構造的です */}
+          <Footer /> {/* ★★★ ここにFooterコンポーネントを追加 ★★★ */}
         </ThemeProvider>
       </body>
     </html>
