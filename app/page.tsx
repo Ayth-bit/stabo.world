@@ -181,6 +181,18 @@ const DistantThreadsList = ({ threads }: { threads: DistantThreadInfo[] }) => {
 
 const HomePage = () => {
   const router = useRouter();
+  // ★★★ ここから追加 ★★★
+  const [brandName, setBrandName] = useState('Stabo');
+
+  useEffect(() => {
+    const hostname = window.location.hostname;
+    if (hostname === 'nial.stabo.world') {
+      setBrandName('NiaL');
+    } else {
+      setBrandName('Stabo');
+    }
+  }, []);
+  // ★★★ ここまで追加 ★★★
 
   const [location, setLocation] = useState<GeolocationResult>({
     latitude: null,
@@ -303,7 +315,7 @@ const HomePage = () => {
         }}
       >
         <h1 style={{ color: "#333", margin: 0, fontSize: "1.5em" }}>
-          stabo.dev
+          {brandName}
         </h1>
         <a
           href="/lp"
