@@ -49,15 +49,6 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const gtmId = "GTM-T5BSMSNR"; // 取得したGTMコンテナIDに置き換えてください
-  useEffect(() => {
-    const hostname = window.location.hostname;
-    if (hostname === 'neal.stabo.world') {
-      document.title = 'NeaL';
-    } else if (hostname === 'stabo.world') {
-      document.title = 'Stabo';
-    }
-    // 初期表示時のみ実行
-  }, []);
 
   return (
     <html lang="ja">
