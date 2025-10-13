@@ -34,6 +34,15 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
       document.documentElement.setAttribute('data-theme', savedTheme);
     }
   }, []);
+  useEffect(() => {
+    // ブラウザ側でホスト名を取得してページタイトルを動的に変更
+    const hostname = window.location.hostname;
+    if (hostname === 'neal.stabo.world') {
+        document.title = 'NeaL';
+    } else if (hostname === 'stabo.world' || hostname === 'stabo.dev') {
+        document.title = 'Stabo';
+    }
+}, []); // ページ読み込み時に一度だけ実行
 
   return (
     <ThemeContext.Provider value={{ theme, setTheme }}>

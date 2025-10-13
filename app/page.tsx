@@ -186,8 +186,8 @@ const HomePage = () => {
 
   useEffect(() => {
     const hostname = window.location.hostname;
-    if (hostname === 'nial.stabo.world') {
-      setBrandName('NiaL');
+    if (hostname === 'neal.stabo.world') {
+      setBrandName('NeaL');
     } else {
       setBrandName('Stabo');
     }
