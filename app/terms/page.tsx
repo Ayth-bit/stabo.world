@@ -4,33 +4,46 @@ const TermsPage = () => {
   return (
     <div className="bg-white dark:bg-gray-900 text-black dark:text-white min-h-screen">
       <div className="container mx-auto py-12 px-6 max-w-4xl">
-        <h1 className="text-4xl font-bold mb-8 text-center">利用規約</h1>
+        <h1 className="text-4xl font-bold mb-4 text-center">利用規約</h1>
+        <p className="text-center text-gray-500 mb-8">最終更新日: 2025年10月10日</p>
         
         <div className="prose dark:prose-invert lg:prose-lg mx-auto">
           <section>
-            <h2>第1条（適用）</h2>
+            <h2>1. サービス概要</h2>
             <p>
-              本規約は、本サービスの提供条件及び本サービスの利用に関する利用者との間の権利義務関係を定めることを目的とし、利用者と当社との間の本サービスの利用に関わる一切の関係に適用されます。
+              Stabo.world は位置情報ベースの匿名掲示板サービスです。ユーザーは位置情報を共有し、投稿できます。
             </p>
           </section>
 
           <section>
-            <h2>第2条（定義）</h2>
-            <p>
-              本規約において使用する以下の用語は、各々以下に定める意味を有するものとします。
-              (1)「サービス利用契約」とは、本規約を契約条件として当社と利用者の間で締結される、本サービスの利用契約を意味します。
-              (2)「知的財産権」とは、著作権、特許権、実用新案権、意匠権、商標権その他の知的財産権を意味します。
-            </p>
+            <h2>2. 利用条件</h2>
+            <ul>
+              <li>13歳以上であること。</li>
+              <li>不適切なコンテンツ（ヘイトスピーチ、違法行為など）の投稿を禁止します。</li>
+              <li>アカウントは本人のみ使用。</li>
+            </ul>
           </section>
 
           <section>
-            <h2>第3条（登録）</h2>
+            <h2>3. 責任の制限</h2>
             <p>
-              本サービスの利用を希望する者は、本規約を遵守することに同意し、かつ当社の定める一定の情報を当社の定める方法で当社に提供することにより、当社に対し、本サービスの利用の登録を申請することができます。
+              当社は、ユーザー生成コンテンツの責任を負いません。サービスは「現状有姿」で提供され、損害に対する責任を負いません。
             </p>
           </section>
           
-          <p>（この先は後ほど追記します）</p>
+          <section>
+            <h2>4. 終了と変更</h2>
+            <p>
+              当社はサービスをいつでも変更・終了できます。違反時はアカウントを停止します。
+            </p>
+          </section>
+
+          <section>
+            <h2>5. 準拠法</h2>
+            <p>
+              本規約は日本法に準拠します。
+            </p>
+          </section>
         </div>
       </div>
     </div>
